@@ -751,6 +751,8 @@ a.pg:hover{transform:translateY(-3px)}
 .article-data .data-table td:first-child{font-weight:600;color:var(--text-2)}
 .article-data .data-note{margin:12px 0 0;color:var(--text-3);font-size:13px;
   line-height:1.7;text-indent:2em;text-align:left}
+.article-data .data-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article-data .data-table.wide{min-width:640px}
 @media (max-width:620px){.article-data .data-table th,.article-data .data-table td{padding:10px 8px;font-size:13px}}
 @media (max-width:960px){.news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:620px){.pin-grid,.news-grid{grid-template-columns:1fr}}
